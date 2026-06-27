@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { QueryProvider } from "@/components/providers/query-provider";
+import { ModeToggle } from "@/components/ui/mode-toggle";
 
 const sourceSans3 = Source_Sans_3({subsets:['latin'],variable:'--font-sans'});
 
@@ -40,7 +41,8 @@ export default function RootLayout({
             defaultTheme="dark"
             enableSystem
             disableTransitionOnChange
-          >{children}</ThemeProvider>
+          >{children}
+          </ThemeProvider>
           </QueryProvider>
       </body>
     </html>
